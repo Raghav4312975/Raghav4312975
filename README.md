@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 4rd Year CSE Student | DSA Enthusiast | Web Developer  <br>Passionate about solving problems with C++ and building modern web experiences.  <br>Currently mastering Data Structures & Algorithms while creating responsive and interactive websites.  <br>Focused on consistency, clean code, and becoming placement-ready for top tech companies.  <br><br>💻 Tech Stack: C++, HTML, CSS, JavaScript, React  <br>📚 Learning: Advanced DSA, Backend Development, System Design  <br>🎯 Goal: Crack top product-based companies & build impactful projects
+🚀 4th Year CSE Student | DSA Enthusiast | Web Developer  <br>Passionate about solving problems with C++ and building modern web experiences.  <br>Currently mastering Data Structures & Algorithms while creating responsive and interactive websites.  <br>Focused on consistency, clean code, and becoming placement-ready for top tech companies.  <br><br>💻 Tech Stack: C++, HTML, CSS, JavaScript, React  <br>📚 Learning: Advanced DSA, Backend Development, System Design  <br>🎯 Goal: Crack top product-based companies & build impactful projects
 
 
 ## 🌐 Socials:
